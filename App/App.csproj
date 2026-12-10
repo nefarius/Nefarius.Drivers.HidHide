@@ -19,7 +19,7 @@
       <PackageReference Include="NJsonSchema" Version="11.6.2" />
       <PackageReference Include="Serilog.Extensions.Hosting" Version="11.0.0" />
       <PackageReference Include="Serilog.Settings.Configuration" Version="11.0.0" />
-      <PackageReference Include="Serilog.Sinks.Console" Version="6.1.1" />
+      <PackageReference Include="Serilog.Sinks.Console" Version="6.1.2" />
     </ItemGroup>
 
 </Project>
